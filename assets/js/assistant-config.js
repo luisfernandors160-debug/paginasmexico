@@ -35,7 +35,7 @@ window.ASSISTANT_CONFIG = {
       { label: "Primero se hace, después pagas", answer: "Puede valorarse para proyectos seleccionados. Requiere aprobación y un acuerdo firmado con condiciones claras.", next: "contacto" }
     ],
     siguiente: [
-      { label: "Quiero una cotización", answer: "¡Vamos a preparar el siguiente paso! Envíanos tu solicitud desde el botón de cotización. También puedes escribir a hola@paginasmexico.com.", next: "contacto" },
+      { label: "Quiero una cotización", answer: "¡Vamos a preparar el siguiente paso! Envíanos tu solicitud desde el botón de cotización. También puedes escribir a paginasmexico@hotmail.com.", next: "contacto" },
       { label: "Ver formas de pago", answer: "Consulta las modalidades en la sección «Pago seguro» de esta página. Las condiciones se confirman antes de comenzar.", next: "pagos" },
       { label: "Volver al inicio", answer: "Claro. ¿En qué más puedo ayudarte?", next: "inicio" }
     ],
