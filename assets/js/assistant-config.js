@@ -41,7 +41,7 @@ window.ASSISTANT_CONFIG = {
     ],
     contacto: [
       { label: "Ir a cotizar", answer: "Te llevo al formulario de contacto para iniciar tu cotización.", action: "contact" },
-      { label: "Enviar correo", answer: "Puedes escribirnos a hola@paginasmexico.com. Cuéntanos qué necesitas y cómo podemos contactarte.", action: "email" },
+      { label: "Enviar correo", answer: "Puedes escribirnos a paginasmexico@hotmail.com. Cuéntanos qué necesitas y cómo podemos contactarte.", action: "email" },
       { label: "Menú principal", answer: "¡Claro! Elige una opción.", next: "inicio" }
     ]
   }
