@@ -31,7 +31,7 @@ window.ASSISTANT_CONFIG = {
     ],
     pagos: [
       { label: "Pago seguro", answer: "La pasarela de pago se habilitará al configurar la cuenta comercial correspondiente. Nunca solicitamos datos de tarjeta por chat.", next: "contacto" },
-      { label: "Contra entrega", answer: "Podemos evaluar esta modalidad. Se establecen por escrito los entregables, revisión, aprobación y momento de liquidación.", next: "contacto" },
+      { label: "Contra entrega", answer: "Primero construimos tu sitio web, después pagas. Así de sencillo: primero ves lo que recibes, después pagas por ello. ", next: "contacto" },
       { label: "Primero se hace, después pagas", answer: "Puede valorarse para proyectos seleccionados. Requiere aprobación y un acuerdo firmado con condiciones claras.", next: "contacto" }
     ],
     siguiente: [
