@@ -12,7 +12,7 @@ window.ASSISTANT_CONFIG = {
   groups: {
     inicio: [
       { label: "Quiero una página web", answer: "¡Excelente! Diseñamos sitios profesionales para presentar tus servicios, atraer clientes y fortalecer tu marca. ¿Qué tipo de proyecto tienes?", next: "tipo" },
-      { label: "Ver servicios", answer: "Creamos páginas corporativas, sitios para profesionales, catálogos, páginas de aterrizaje y experiencias web a medida. ¿Qué te gustaría conocer?", next: "servicios" },
+      { label: "Ver servicios", answer: "Creamos páginas web profesionales y sistemas inteligentes de atención, respuesta y ventas automáticas para negocios, profesionales y empresas.", next: "servicios" },
       { label: "¿Cuánto cuesta?", answer: "El precio depende de las secciones, funciones y contenido. Para darte una cotización real, cuéntanos qué tipo de negocio tienes y qué necesitas.", next: "tipo" },
       { label: "Formas de pago", answer: "Podemos revisar pago seguro, pago contra entrega o un esquema de trabajo por etapas. Las condiciones se acuerdan por escrito antes de iniciar.", next: "pagos" },
       { label: "Hablar con una persona", answer: "Con gusto. Déjanos tu nombre y medio de contacto en el formulario de cotización o escríbenos a #..2211119625 o al correo paginasmexico@hotmail.com.", next: "contacto" }
