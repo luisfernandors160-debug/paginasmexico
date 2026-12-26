@@ -15,7 +15,7 @@ window.ASSISTANT_CONFIG = {
       { label: "Ver servicios", answer: "Creamos páginas corporativas, sitios para profesionales, catálogos, páginas de aterrizaje y experiencias web a medida. ¿Qué te gustaría conocer?", next: "servicios" },
       { label: "¿Cuánto cuesta?", answer: "El precio depende de las secciones, funciones y contenido. Para darte una cotización real, cuéntanos qué tipo de negocio tienes y qué necesitas.", next: "tipo" },
       { label: "Formas de pago", answer: "Podemos revisar pago seguro, pago contra entrega o un esquema de trabajo por etapas. Las condiciones se acuerdan por escrito antes de iniciar.", next: "pagos" },
-      { label: "Hablar con una persona", answer: "Con gusto. Déjanos tu nombre y medio de contacto en el formulario de cotización o escríbenos a #2211119625 o al correo paginasmexico@hotmail.com.", next: "contacto" }
+      { label: "Hablar con una persona", answer: "Con gusto. Déjanos tu nombre y medio de contacto en el formulario de cotización o escríbenos a https://wa.me/2211119625 o al correo paginasmexico@hotmail.com.", next: "contacto" }
     ],
     tipo: [
       { label: "Negocio o tienda", answer: "Podemos crear una web para mostrar tus productos, ubicación, horarios, contacto y catálogo. ¿Qué te gustaría hacer ahora?", next: "siguiente" },
